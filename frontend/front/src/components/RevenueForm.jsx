@@ -20,12 +20,41 @@ function RevenueForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white p-6 rounded-lg shadow-lg">
-      <FormInput label="Montant (Ar)" type="number" value={amount} onChange={(e) => setAmount(e.target.value)} placeholder="Montant" />
-      <FormInput label="Date" type="date" value={date} onChange={(e) => setDate(e.target.value)} placeholder="jj/mm/aaaa" />
-      <FormInput label="Source" type="text" value={source} onChange={(e) => setSource(e.target.value)} placeholder="Source" />
-      <FormInput label="Description (optionnel)" type="text" value={description} onChange={(e) => setDescription(e.target.value)} placeholder="Description" />
-      <button type="submit" className="w-full bg-purple-600 text-white p-2 rounded-md">Ajouter un revenu</button>
+    <form onSubmit={handleSubmit} className="bg-[#b0a7a7]/50 p-6 rounded-lg shadow-lg border border-[#09080D]">
+      <FormInput
+        label="Montant (Ar)"
+        type="number"
+        value={amount}
+        onChange={(e) => setAmount(e.target.value)}
+        placeholder="Montant"
+      />
+      <FormInput
+        label="Date"
+        type="date"
+        value={date}
+        onChange={(e) => setDate(e.target.value)}
+        placeholder="jj/mm/aaaa"
+      />
+      <FormInput
+        label="Source"
+        type="text"
+        value={source}
+        onChange={(e) => setSource(e.target.value)}
+        placeholder="Source"
+      />
+      <FormInput
+        label="Description (optionnel)"
+        type="text"
+        value={description}
+        onChange={(e) => setDescription(e.target.value)}
+        placeholder="Description"
+      />
+      <button
+        type="submit"
+        className="w-full bg-[#FF6600] text-[#09080D] p-2 rounded-md font-medium hover:bg-[#FFE4B5] hover:text-[#09080D] transition"
+      >
+        Ajouter un revenu
+      </button>
     </form>
   );
 }

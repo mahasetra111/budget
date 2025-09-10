@@ -10,7 +10,7 @@ function PieChartComponent({ expenses, revenues }) {
     { name: 'Revenus', value: totalRevenues },
   ];
 
-  const COLORS = ['#0088FE', '#00C49F'];
+  const COLORS = ['#FF6600', '#FFE4B5'];
 
   return (
     <PieChart width={400} height={300}>

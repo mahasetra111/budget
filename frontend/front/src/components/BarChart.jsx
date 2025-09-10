@@ -15,11 +15,11 @@ function BarChartComponent({ expenses }) {
   return (
     <BarChart width={500} height={300} data={data}>
       <CartesianGrid strokeDasharray="3 3" />
-      <XAxis dataKey="name" stroke="#2c3e50" />
-      <YAxis stroke="#2c3e50" />
+      <XAxis dataKey="name" stroke="#FF6600" />
+      <YAxis stroke="#FF6600" />
       <Tooltip />
       <Legend wrapperStyle={{ color: '#2c3e50' }} />
-      <Bar dataKey="uv" fill="#3498db" />
+      <Bar dataKey="uv" fill="#FFE4B5" />
     </BarChart>
   );
 }
